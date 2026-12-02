@@ -55,5 +55,11 @@
     "title": "LampungDev - Dasar Dasar Reactjs + Studi Kasus",
     "description": "Kursus ini dibawakan oleh M Danil Rafiqi. Membahas mengenai dasar dasar reactjs dan studi kasus membuat Dashboard Admin menggunakan React Antd",
     "url": "https://www.youtube.com/playlist?list=PLp6BJq2fT_g91yCNCWi_bIe-ng7S7rt6V"
+  },
+  {
+    "type": "Persiapan Wawancara",
+    "title": "Pertanyaan Wawancara React (EN)",
+    "description": "Kumpulan pertanyaan wawancara React berbahasa Inggris beserta penjelasan jawabannya, mencakup komponen, state, hooks, rendering, dan performa. Gratis tanpa perlu mendaftar; sebagian materi lanjutan di situs yang sama berbayar.",
+    "url": "https://frontendatlas.com/react/interview-questions"
   }
 ]
